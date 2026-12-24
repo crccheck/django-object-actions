@@ -4,12 +4,6 @@
 
 ## v6.0.0 (2026-12-24)
 
-### Documentation
-
-- Suppress license line from CHANGELOG.md
-  ([#201](https://github.com/crccheck/django-object-actions/pull/201),
-  [`a0595bf`](https://github.com/crccheck/django-object-actions/commit/a0595bf36f6bf764c91edb46eda45a4e4a682a36))
-
 ### Features
 
 - Drop Python<3.11 and Django<5.2
@@ -21,6 +15,12 @@
   version.
 
   To simplify my projects, I am now using `uv` here too.
+
+### Documentation
+
+- Suppress license line from CHANGELOG.md
+  ([#201](https://github.com/crccheck/django-object-actions/pull/201),
+  [`a0595bf`](https://github.com/crccheck/django-object-actions/commit/a0595bf36f6bf764c91edb46eda45a4e4a682a36))
 
 
 ## v5.1.2 (2026-05-28)
