@@ -2,6 +2,19 @@
 
 <!-- version list -->
 
+## v6.0.1 (2026-12-24)
+
+### Bug Fixes
+
+- Fix missing 6.0 CHANGELOG entry
+  ([#207](https://github.com/crccheck/django-object-actions/pull/207),
+  [`75f2e6c`](https://github.com/crccheck/django-object-actions/commit/75f2e6c9c982a8371a7820a37351addf0bbc4cde))
+
+- **ci**: Lint PR titles broke on GitHub bullshit
+  ([#208](https://github.com/crccheck/django-object-actions/pull/208),
+  [`4502822`](https://github.com/crccheck/django-object-actions/commit/4502822951652a1433abf83bcf52c44aa26c8718))
+
+
 ## v6.0.0 (2026-12-24)
 
 ### Features
