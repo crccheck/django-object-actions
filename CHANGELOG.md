@@ -2,6 +2,27 @@
 
 <!-- version list -->
 
+## v6.0.0 (2026-12-24)
+
+### Documentation
+
+- Suppress license line from CHANGELOG.md
+  ([#201](https://github.com/crccheck/django-object-actions/pull/201),
+  [`a0595bf`](https://github.com/crccheck/django-object-actions/commit/a0595bf36f6bf764c91edb46eda45a4e4a682a36))
+
+### Features
+
+- Drop Python<3.11 and Django<5.2
+  ([#202](https://github.com/crccheck/django-object-actions/pull/202),
+  [`1839385`](https://github.com/crccheck/django-object-actions/commit/1839385a2301e28378d54e49dbbff571f319ff06))
+
+  Drop support for EOL versions: Python 3.9, Python 3.10, Django 4.2,
+  Django 5.0, and Django 5.1. Bring up the code style to the new minimum
+  version.
+
+  To simplify my projects, I am now using `uv` here too.
+
+
 ## v5.1.2 (2026-05-28)
 
 ### Bug Fixes
