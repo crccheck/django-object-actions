@@ -47,7 +47,7 @@ coverage: ## Run and then display coverage report
 
 .PHONY: CHANGELOG.md
 CHANGELOG.md: ## Preview the changelog
-	printf '[tool.semantic_release.branches.any]\nmatch = ".*"' > /tmp/psr-override.toml
+	printf '[tool.semantic_release.branches.any]\nmatch = ".*"\n[tool.semantic_release.changelog]\nexclude_commit_patterns = ["^chore"]\n' > /tmp/psr-override.toml
 	.venv/bin/semantic-release -c /tmp/psr-override.toml changelog
 
 resetdb: ## Delete and then recreate the dev sqlite database

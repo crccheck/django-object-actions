@@ -25,6 +25,17 @@ jobs:
       - name: Setup | Force release branch to be at workflow sha
         run: |
           git reset --hard ${{ github.sha }}
+      - name: Setup | Write release config without license spam
+        run: |
+          cat > releaserc.toml <<'EOF'
+          [semantic_release]
+          version_toml = ["pyproject.toml:project.version"]
+          version_variables = ["django_object_actions/__init__.py:__version__"]
+          build_command = "pip install build && python -m build"
+
+          [semantic_release.changelog]
+          exclude_commit_patterns = ['^chore']
+          EOF
       - name: Action | Python Semantic Release
         id: release
         # https://github.com/python-semantic-release/python-semantic-release/releases
@@ -32,6 +43,7 @@ jobs:
         uses: python-semantic-release/python-semantic-release@b700dbeb1f431a0fcc30a79f3f0869407fe07278 # v10.7.0
         with:
           github_token: ${{ secrets.BOT_GITHUB_TOKEN }}
+          config_file: releaserc.toml
 
       - name: Publish | Upload package to PyPI
         # https://github.com/pypa/gh-action-pypi-publish/releases
